@@ -1,0 +1,125 @@
+##############################################
+# NODE / NEXT.JS
+##############################################
+
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+dist/
+
+# Env files
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Next.js types and cache
+.next/
+.next/static/
+.next/cache/
+.next/server/
+
+# Vercel
+.vercel/
+
+# SWC
+swc/*.swc
+
+# Build artifacts
+*.tsbuildinfo
+
+
+##############################################
+# PYTHON / FASTAPI
+##############################################
+
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test cache
+.pytest_cache/
+.pyre/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# PyCharm / VSCode
+.idea/
+.vscode/
+
+# Python cache
+*.egg-info/
+.eggs/
+*.spec
+
+
+##############################################
+# MACHINE LEARNING / MODELS
+##############################################
+
+# Model files
+*.pkl
+*.pickle
+*.joblib
+
+# Data files
+*.csv
+*.tsv
+*.parquet
+*.feather
+
+# Training runs
+runs/
+logs/
+
+##############################################
+# OS / EDITOR SPECIFIC
+##############################################
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+\$RECYCLE.BIN/
+
+# Linux
+*~
+
+##############################################
+# PROJECT SPECIFIC
+##############################################
+
+# Ignore frontend nested git repo (if accidentally created)
+frontend/.git/
+backend/.git/
+
+# Ignore uploads
+uploads/
+media/
+public/uploads/
+
+############################
